@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Rawoof Fashion</title>
+
+<style>
+body{margin:0;font-family:Arial;background:#f5f5f6}
+
+header{
+background:#ff3f6c;
+color:white;
+padding:15px;
+font-size:22px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:10px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+button{
+background:#ff3f6c;
+color:white;
+border:none;
+padding:10px;
+width:100%;
+border-radius:5px;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>Rawoof Fashion Store</header>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://picsum.photos/300/300?1">
+<h3>T-Shirt</h3>
+<p>₹799</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/300/300?2">
+<h3>Jeans</h3>
+<p>₹1499</p>
+<button>Add to Cart</button>
+</div>
+
+</div>
+<script>
+let cart=[];
+
+document.querySelectorAll("button").forEach((btn,i)=>{
+btn.onclick=()=>{
+alert("Added to cart");
+};
+});
+</script>
+</body>
+</html>
